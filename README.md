@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する瞑想タイマーアプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/meditation-timer/
+
+## ライセンス
+
+[MIT License](LICENSE)
